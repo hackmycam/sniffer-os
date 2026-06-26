@@ -21,6 +21,22 @@
 
 ---
 
+## 📸 Hardware Gallery
+
+<p align="center">
+  <img src="images/full_assembly.jpg" width="600" alt="Full Assembly"/>
+  <br><em>Complete wiring — ESP32 + PN532 + CC1101 + SSD1306 OLED</em>
+</p>
+
+| | |
+|:---:|:---:|
+| <img src="images/esp32_board.jpg" width="350" alt="ESP32 Board"/> | <img src="images/pn532_nfc_module.jpg" width="350" alt="PN532 NFC Module"/> |
+| **ESP32-WROOM-32** — Main MCU | **PN532 NFC Module** — I2C card reader |
+| <img src="images/cc1101_subghz.jpg" width="350" alt="CC1101 433MHz"/> | |
+| **CC1101 433MHz** — Sub-GHz transceiver with helical antenna | |
+
+---
+
 ## 🧰 Features
 
 | Module | Description |
@@ -133,6 +149,11 @@ After uploading `main.py`, the device will boot into **Sniffer OS** automaticall
 ```
 sniffer-os/
 ├── main.py            # Main firmware — OS, menus, all tool modules
+├── images/            # Hardware photos for documentation
+│   ├── full_assembly.jpg
+│   ├── esp32_board.jpg
+│   ├── pn532_nfc_module.jpg
+│   └── cc1101_subghz.jpg
 ├── ssd1306.py         # SSD1306 OLED I2C driver (dependency)
 ├── pn532.py           # PN532 NFC I2C driver (dependency)
 ├── flipper_ble.py     # BLE UART service for companion app (optional)
